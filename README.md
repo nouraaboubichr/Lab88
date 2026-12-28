@@ -27,3 +27,7 @@ Exemple de création :
 Le client reçoit StudentResponseDTO, jamais l'entité. L'âge doit être compris entre 17 et 100, l'email est unique. Les erreurs sont renvoyées au format ProblemDetail.
 Tests : `mvn test` (mapper) ; après lancement d'une base H2 vierge, `python tests/smoke.py` (CRUD et validation).
 Projet de démonstration locale, sans authentification.
+<img width="379" height="261" alt="image" src="https://github.com/user-attachments/assets/3beb3345-98f4-4aea-8741-f015c9476f4e" />
+<img width="379" height="446" alt="image" src="https://github.com/user-attachments/assets/ebb1c19b-a441-45eb-96e7-5fd320bf8283" />
+<img width="379" height="464" alt="image" src="https://github.com/user-attachments/assets/907f293b-aa3f-4b29-bd6c-8e2bebb2b3e1" />
+
